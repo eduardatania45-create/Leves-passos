@@ -1,125 +1,372 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Leves Passos by Daya — calçados e acessórios.">
-  <title>Leves Passos by Daya</title>
+
+  <meta name="description" content="Leves Passos by Daya — calçados e acessórios para todos os momentos.">
+  <meta name="theme-color" content="#173b2d">
+
+  <title>Leves Passos by Daya | Coleção de Natal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- BARRA SUPERIOR -->
   <div class="barra-topo">
-    LEVES PASSOS BY DAYA · ESTILO EM CADA PASSO
+    ✦ COLEÇÃO ESPECIAL DE NATAL · LEVES PASSOS BY DAYA ✦
   </div>
 
+  <!-- CABEÇALHO -->
   <header id="inicio">
-    <a class="logo" href="#inicio">
-      ◯ <span>LEVES PASSOS<small>BY DAYA</small></span>
+
+    <a class="logo" href="#inicio" aria-label="Leves Passos by Daya - início">
+
+      <img src="imagens/logo-natal.jpg" alt="Logo de Natal Leves Passos by Daya">
+
+      <span>
+        LEVES PASSOS
+        <small>BY DAYA</small>
+      </span>
+
     </a>
 
-    <form id="formBusca">
-      <input id="campoBusca" placeholder="Buscar produtos..." aria-label="Buscar produtos">
-      <button type="submit">⌕</button>
+    <form id="formBusca" role="search">
+
+      <input
+        id="campoBusca"
+        type="search"
+        placeholder="Buscar produtos..."
+        aria-label="Buscar produtos"
+      >
+
+      <button type="submit" aria-label="Buscar">⌕</button>
+
     </form>
 
-    <button id="abrirCarrinho">
-      ♡ Sacola <b id="contadorCarrinho">0</b>
+    <button id="abrirCarrinho" class="botao-sacola" type="button">
+
+      ♡ Sacola
+      <b id="contadorCarrinho">0</b>
+
     </button>
+
   </header>
 
-  <nav>
+  <!-- MENU DE NAVEGAÇÃO -->
+  <nav aria-label="Navegação principal">
+
     <a href="#inicio">Início</a>
+
     <a href="#produtos" data-filtro="Todos">Todos</a>
-    <a href="#produtos" data-filtro="Sandálias">Sandálias</a>
+
     <a href="#produtos" data-filtro="Tênis">Tênis</a>
-    <a href="#produtos" data-filtro="Sapatos">Sapatos</a>
-    <a href="#produtos" data-filtro="Bolsas">Bolsas</a>
-    <a href="#produtos" data-filtro="Acessórios">Acessórios</a>
+
+    <a href="#produtos" data-filtro="Sandálias">Sandálias</a>
+
     <a href="#sobre">Sobre</a>
+
+    <a href="#contato">Contato</a>
+
   </nav>
 
+  <!-- BANNER PRINCIPAL -->
   <section class="hero">
-    <div>
-      <p class="etiqueta">LEVES PASSOS BY DAYA</p>
-      <h1>Seu estilo.<br><em>Seu momento.</em></h1>
-      <p>Calçados e acessórios para acompanhar você em todos os momentos.</p>
-      <a class="botao" href="#produtos">Conheça a coleção ↗</a>
+
+    <div class="hero-conteudo">
+
+      <p class="etiqueta">
+        UM NATAL CHEIO DE ESTILO
+      </p>
+
+      <h1>
+        Presentes que combinam com
+        <em>seus passos.</em>
+      </h1>
+
+      <p>
+        Descubra modelos especiais para celebrar,
+        presentear e viver bons momentos.
+      </p>
+
+      <a class="botao" href="#produtos">
+        Conheça a coleção
+        <span>↗</span>
+      </a>
+
+      <div class="detalhe-natal">
+        ✦ EDIÇÃO ESPECIAL DE NATAL ✦
+      </div>
+
     </div>
-    <img src="produtos/produto-001.jpg" alt="Calçado do catálogo">
+
+    <div class="hero-imagem">
+
+      <img
+        src="produtos/produto-001.jpg"
+        alt="Modelo da coleção de calçados"
+        fetchpriority="high"
+      >
+
+      <span class="selo-natal">
+        Especial
+        <br>
+        de Natal
+      </span>
+
+    </div>
+
   </section>
 
-  <section class="beneficios">
+  <!-- BENEFÍCIOS -->
+  <section class="beneficios" aria-label="Benefícios">
+
     <span>♡ Atendimento personalizado</span>
+
     <span>✧ Modelos para você</span>
-    <span>◇ Compra prática</span>
+
+    <span>◇ Compra prática pelo WhatsApp</span>
+
   </section>
 
+  <!-- VITRINE DE PRODUTOS -->
   <main id="produtos">
-    <p class="etiqueta">ESCOLHA SEU FAVORITO</p>
-    <h2>Nossa vitrine</h2>
-    <p>Consulte cores, numeração, preço e disponibilidade com a loja.</p>
 
-    <div id="filtros">
-      <button data-filtro="Todos" class="ativo">Todos</button>
-      <button data-filtro="Sandálias">Sandálias</button>
-      <button data-filtro="Tênis">Tênis</button>
-      <button data-filtro="Sapatos">Sapatos</button>
-      <button data-filtro="Bolsas">Bolsas</button>
-      <button data-filtro="Acessórios">Acessórios</button>
+    <div class="titulo-secao">
 
-      <label>
-        Ordenar
-        <select id="ordenacao">
-          <option value="destaque">Destaques</option>
-          <option value="nome">Nome</option>
-        </select>
-      </label>
+      <p class="etiqueta">
+        ESCOLHA SEU FAVORITO
+      </p>
+
+      <h2>Nossa vitrine</h2>
+
+      <p>
+        Consulte cores, numeração, preço e disponibilidade
+        diretamente com a loja.
+      </p>
+
     </div>
 
-    <div id="gradeProdutos"></div>
+    <!-- FILTROS -->
+    <div id="filtros">
+
+      <div class="botoes-filtro">
+
+        <button
+          type="button"
+          data-filtro="Todos"
+          class="ativo"
+        >
+          Todos
+        </button>
+
+        <button
+          type="button"
+          data-filtro="Tênis"
+        >
+          Tênis
+        </button>
+
+        <button
+          type="button"
+          data-filtro="Sandálias"
+        >
+          Sandálias
+        </button>
+
+      </div>
+
+      <label class="ordenar">
+
+        Ordenar
+
+        <select id="ordenacao">
+
+          <option value="destaque">Destaques</option>
+
+          <option value="nome">Nome</option>
+
+        </select>
+
+      </label>
+
+    </div>
+
+    <!-- PRODUTOS GERADOS PELO JAVASCRIPT -->
+    <div id="gradeProdutos" aria-live="polite"></div>
+
     <p id="semResultados" hidden>
       Não encontramos produtos com essa busca.
     </p>
+
   </main>
 
+  <!-- SOBRE A LOJA -->
   <section class="sobre" id="sobre">
-    <h2>Leves passos, <em>grandes momentos.</em></h2>
-    <p>Calçados e acessórios para valorizar seu estilo.</p>
-    <p>
-      Instagram:
-      <a href="https://www.instagram.com/leves_passos/" target="_blank">
-        @leves_passos
+
+    <div>
+
+      <p class="etiqueta">
+        NOSSA ESSÊNCIA
+      </p>
+
+      <h2>
+        Leves passos,
+        <em>grandes momentos.</em>
+      </h2>
+
+      <p>
+        Calçados escolhidos para acompanhar seu estilo
+        em cada ocasião. Será um prazer atender você!
+      </p>
+
+      <a
+        href="https://www.instagram.com/leves_passos/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        @leves_passos ↗
       </a>
-    </p>
+
+    </div>
+
+    <div class="sobre-selo">
+
+      Leves
+      <br>
+
+      <em>Passos</em>
+
+      <small>BY DAYA</small>
+
+      <span>✦</span>
+
+    </div>
+
   </section>
 
+  <!-- CONTATO -->
   <section class="contato" id="contato">
-    <h2>Vamos conversar?</h2>
-    <button id="falarLoja" class="botao">
+
+    <p class="etiqueta">
+      ESTAMOS AQUI PARA VOCÊ
+    </p>
+
+    <h2>
+      Encontrou seu favorito?
+    </h2>
+
+    <p>
+      Fale com a loja para confirmar valores,
+      tamanhos e disponibilidade.
+    </p>
+
+    <button
+      id="falarLoja"
+      class="botao"
+      type="button"
+    >
       Chamar no WhatsApp ↗
     </button>
+
   </section>
 
-  <footer>© 2026 Leves Passos by Daya</footer>
+  <!-- RODAPÉ -->
+  <footer>
 
+    <p>
+      LEVES PASSOS
+      <span>BY DAYA</span>
+    </p>
+
+    <small>
+      © 2026 Leves Passos by Daya · Feito com carinho
+    </small>
+
+  </footer>
+
+  <!-- MODAL DA SACOLA -->
   <div id="fundoModal" hidden>
-    <section class="painel">
+
+    <section
+      class="painel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="tituloSacola"
+    >
+
       <div class="topo">
-        <h2>Minha sacola</h2>
-        <button id="fecharCarrinho">×</button>
+
+        <div>
+
+          <p class="etiqueta">
+            SEUS FAVORITOS
+          </p>
+
+          <h2 id="tituloSacola">
+            Minha sacola
+          </h2>
+
+        </div>
+
+        <button
+          id="fecharCarrinho"
+          class="fechar"
+          type="button"
+          aria-label="Fechar sacola"
+        >
+          ×
+        </button>
+
       </div>
 
       <div id="itensCarrinho"></div>
-      <p>Total estimado: <strong id="totalCarrinho">R$ 0,00</strong></p>
-      <small>Preços e frete a confirmar.</small>
 
-      <button id="finalizarPedido" class="botao">
+      <p class="aviso-total">
+
+        Total:
+
+        <strong id="totalCarrinho">
+          A confirmar
+        </strong>
+
+      </p>
+
+      <small>
+        Preços, frete e formas de pagamento
+        serão confirmados pela loja.
+      </small>
+
+      <button
+        id="finalizarPedido"
+        class="botao botao-largo"
+        type="button"
+      >
         Enviar pedido pelo WhatsApp
       </button>
-      <button id="limparCarrinho">Esvaziar sacola</button>
+
+      <button
+        id="limparCarrinho"
+        class="limpar"
+        type="button"
+      >
+        Esvaziar sacola
+      </button>
+
     </section>
+
   </div>
 
-  <script src="leve.passos.js"></script>
+  <!-- JAVASCRIPT -->
+ <script src="script.js"></script>
+
 </body>
 </html>
